@@ -2,7 +2,7 @@ Welcome to the learnjs wiki!
 
 * 試す時
 ```
-.sspa liveserver
+  ./sspa liveserver
 ```
 
 - http://localhost:9292
