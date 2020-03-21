@@ -7,3 +7,9 @@
 ``` 
 npm install -g livereloadx
 ``` 
+
+* 使い方
+
+```
+./sspa liveserver
+```
